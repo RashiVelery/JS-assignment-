@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>📞 Phonebook</h1>
+            <p class="subtitle">Manage your contacts with ease</p>
+        </header>
+
+        <div class="main-content">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="🔍 Search contacts by name or phone number...">
+            </div>
+
+            <div class="actions">
+                <button class="btn-primary" onclick="openAddModal()">➕ Add Contact</button>
+                <button class="btn-secondary" onclick="loadSampleData()">📥 Load Sample Data</button>
+                <button class="btn-danger" onclick="clearAllContacts()">🗑️ Clear All</button>
+            </div>
+
+            <div id="messageContainer"></div>
+            <div id="contactsContainer"></div>
+        </div>
+    </div>
+
+    <!-- Add/Edit Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header" id="modalTitle">Add New Contact</div>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="contactName">Name *</label>
+                    <input type="text" id="contactName" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactPhone">Phone Number *</label>
+                    <input type="tel" id="contactPhone" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactEmail">Email</label>
+                    <input type="email" id="contactEmail">
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn-secondary" onclick="closeModal()">Cancel</button>
+                    <button type="submit" class="btn-success">Save Contact</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
